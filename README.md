@@ -90,8 +90,4 @@ MIT License
 
 ## 👤 Author
 
-Sonal Takalikar
-
----
-
-Built for Memory Machines Co-Op Application
+Jugal Wable
